@@ -1,0 +1,72 @@
+first time for first pc|leptop
+ssh -keygen
+enter
+enter
+enter
+enter
+ssh key ကို ထပ်ထုတ်မယ်ဆိုရင် ထပ်စမ်းမယ်ဆိုရင်
+တစ်ခါထုတ်ပြီး မိနစ်၂၀
+
+command line for git
+ git--version
+
+git config --global user.name "WaiPyoeTun"
+
+git config --global user.email 'waiphyoetun@gmail.com'
+
+git config user.email
+
+
+git installing for project in that place
+
+
+open git hub cmd
+ git init
+
+git remote add origin git@github.com:winhtetmgmg555/ptt-software-company-ltd.git
+
+this is for un uploaded file
+git status
+
+adding files 
+git add -A
+
+before uploading file to github
+
+git commit -m ' name '
+
+For uploading to github
+git push -u origin master
+
+
+-----------------
+
+update codes
+adding files
+git -add -A
+
+before uploading file to github
+git commit --m 'name'
+
+for uploading to github
+git push -u  origin master
+
+-----------------
+download files from github to my pc/leptop
+git pull -u origin master
+
+--------
+turning html file to php
+<?php
+	require  index.html
+?>
+
+In heruko on cmd
+git int
+heroku git:remote -a waiphyoptt
+ git add .
+git commit -am "make it better"
+git push heroku master
+
+
+
