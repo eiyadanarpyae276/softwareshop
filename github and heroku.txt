@@ -1,4 +1,4 @@
-first time for first pc|leptop
+first time for first pc|leptop,wirte code in cmt
 ssh -keygen
 enter
 enter
@@ -8,7 +8,7 @@ ssh key ကို ထပ်ထုတ်မယ်ဆိုရင် ထပ်စ�
 တစ်ခါထုတ်ပြီး မိနစ်၂၀
 
 command line for git
- git--version
+ git--version | git
 
 git config --global user.name "WaiPyoeTun"
 
@@ -25,7 +25,7 @@ open git hub cmd
 
 git remote add origin git@github.com:winhtetmgmg555/ptt-software-company-ltd.git
 
-this is for un uploaded file
+this is for  uploaded file
 git status
 
 adding files 
@@ -33,7 +33,7 @@ git add -A
 
 before uploading file to github
 
-git commit -m ' name '
+git commit --m ' name '
 
 For uploading to github
 git push -u origin master
@@ -68,5 +68,5 @@ heroku git:remote -a waiphyoptt
 git commit -am "make it better"
 git push heroku master
 
-
+heroku open
 
