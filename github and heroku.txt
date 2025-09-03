@@ -1,5 +1,5 @@
 first time for first pc|leptop,wirte code in cmt
-ssh -keygen
+ssh-keygen
 enter
 enter
 enter
@@ -7,12 +7,14 @@ enter
 ssh key ကို ထပ်ထုတ်မယ်ဆိုရင် ထပ်စမ်းမယ်ဆိုရင်
 တစ်ခါထုတ်ပြီး မိနစ်၂၀
 
+ssh -T git@github.com
+
 command line for git
  git--version | git
 
-git config --global user.name "WaiPyoeTun"
+git config --global user.name "WaiPhyoeTun"
 
-git config --global user.email 'waiphyoetun@gmail.com'
+git config --global user.email 'waiphyoetun567@gmail.com'
 
 git config user.email
 
